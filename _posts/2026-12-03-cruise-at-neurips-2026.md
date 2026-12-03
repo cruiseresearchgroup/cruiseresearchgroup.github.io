@@ -1,7 +1,7 @@
 ---
 title: "CRUISE @ NeurIPS 2026"
 categories: newblog
-header-img: images/people/cruise_group_nov2025.jpeg
+header-img: images/others/neurips2026.png
 description: "Sydney, 4–12 December: nine papers, talks at ML4H, the Australia–Korea AI Workshop and FMTS, and the events we're hosting around NeurIPS 2026."
 ---
 
