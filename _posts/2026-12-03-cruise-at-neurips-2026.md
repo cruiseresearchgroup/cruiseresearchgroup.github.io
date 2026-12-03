@@ -2,7 +2,7 @@
 title: "CRUISE @ NeurIPS 2026"
 categories: newblog
 header-img: images/others/neurips2026.png
-description: "Sydney, 4–12 December: eleven main-conference papers, three workshop papers, talks at ML4H, the Australia–Korea AI Workshop and FMTS, and the events we're hosting around NeurIPS 2026."
+description: "Sydney, 4–12 December: eleven main-conference papers, three workshop papers, talks at ML4H, the Australia–Korea AI Workshop, FMTS and XAI4Science, and the events we're hosting around NeurIPS 2026."
 ---
 
 <style>
@@ -22,18 +22,18 @@ description: "Sydney, 4–12 December: eleven main-conference papers, three work
 
 <div class="nips26" markdown="1">
 
-NeurIPS comes to Sydney this year, and the CRUISE Lab at UNSW is at the conference all week. We have eleven papers in the main conference, seven in the research track and four in the Evaluations & Datasets track, and three more at workshops on Friday and Saturday. Flora Salim is also speaking at the UNSW Engineering breakfast before the conference, at ML4H on Sunday, at the Australia–Korea AI Workshop on Monday and at the FMTS workshop on Friday. On Tuesday evening, UNSW is hosting drinks on the harbour.
+NeurIPS comes to Sydney this year, and the CRUISE Lab at UNSW is at the conference all week. We have eleven papers in the main conference, seven in the research track and four in the Evaluations & Datasets track, and three more at workshops on Friday and Saturday. Flora Salim is also speaking at the UNSW Engineering breakfast before the conference, at ML4H on Sunday, at the Australia–Korea AI Workshop on Monday, at the FMTS workshop on Friday and at the XAI4Science workshop on Saturday. On Tuesday evening, UNSW is hosting drinks on the harbour.
 
 The table below has everything with a date. Times are Sydney time (AEDT).
 
-<p class="toc"><a href="#the-week">The week</a> · <a href="#papers">Papers</a> · <a href="#workshop-papers">Workshop papers</a> · <a href="#minds-and-machines">Minds and Machines</a> · <a href="#ml4h">ML4H</a> · <a href="#australia-korea">Australia–Korea AI Workshop</a> · <a href="#latent-space">Latent Space</a> · <a href="#fmts">FMTS</a> · <a href="#paris">Paris</a> · <a href="#find-us">Find us</a></p>
+<p class="toc"><a href="#the-week">The week</a> · <a href="#papers">Papers</a> · <a href="#workshop-papers">Workshop papers</a> · <a href="#minds-and-machines">Minds and Machines</a> · <a href="#ml4h">ML4H</a> · <a href="#australia-korea">Australia–Korea AI Workshop</a> · <a href="#latent-space">Latent Space</a> · <a href="#fmts">FMTS</a> · <a href="#xai4science">XAI4Science</a> · <a href="#paris">Paris</a> · <a href="#find-us">Find us</a></p>
 
 ## The week
 {: #the-week}
 
 | When | What | Where |
 |---|---|---|
-| Fri 4 Dec, 7:30–9:30am | [Minds and Machines](#minds-and-machines): UNSW Engineering breakfast panel on AGI and Physical AI | Hilton Sydney |
+| Fri 4 Dec, 7:30–9:30am | [Minds and Machines](#minds-and-machines): Flora is on the breakfast panel on AGI and Physical AI | Hilton Sydney |
 | Sun 6 Dec, 10:20am | [ML4H 2026](#ml4h): Flora's perspective talk | Sydney Masonic Centre |
 | Mon 7 Dec, 8:30am–1:15pm | [Australia–Korea AI Workshop](#australia-korea), Session 1: Research Exchange | UNSW Kensington |
 | Tue 8 Dec, 10am–1pm | Posters: [FOGO](#fogo), [MAGE](#mage) | ICC Sydney, Hall 1–4 |
@@ -47,6 +47,7 @@ The table below has everything with a date. Times are Sydney time (AEDT).
 | Fri 11 Dec | [FMTS workshop](#fmts): Flora's invited talk and the [TRACE-TS](#trace-ts) poster | ICC Sydney, Room C4.5 |
 | Sat 12 Dec, 11:15am–12pm | Workshop poster: [AutoB2G](#autob2g) | ICC Sydney, Room MR C2.5 & C2.6 |
 | Sat 12 Dec | Workshop poster: [FBTE](#fbte) | ICC Sydney, Hall 3 |
+| Sat 12 Dec | [XAI4Science workshop](#xai4science): Flora gives a talk | Sydney |
 | Sat 12 Dec, 8:30am–6:30pm Paris time | [Grounded User Simulation workshop](#paris), co-organised by Flora | Paris, Palais des congrès |
 
 ## Papers
@@ -186,7 +187,7 @@ Continually pre-training a mixture-of-experts (MoE) model on new data means adap
 
 <span class="when">Friday 4 December, 7:30–9:30am · Hilton Sydney, 488 George St</span>
 
-Before the conference starts, UNSW Engineering is hosting a breakfast on AGI and Physical AI, with support from NVIDIA. The panel will look at how AI models perceive, reason and act in the real world, and how people will work alongside them. Flora is on the panel with Meredith Ringel Morris (Google DeepMind), Fabio Ramos (NVIDIA and the University of Sydney) and Alexander Long (Pluralis Research). Sue Keay of the UNSW AI Institute moderates, and Julien Epps, Dean of UNSW Engineering, opens. [Event page](https://www.eventbrite.com.au/e/minds-and-machines-people-artificial-general-intelligence-tickets-2004932435887).
+Before the conference starts, UNSW Engineering is hosting a breakfast on AGI and Physical AI, with support from NVIDIA. The panel will look at how AI models perceive, reason and act in the real world, and how people will work alongside them. Flora joins Merrie Morris (DeepMind), Fabio Ramos (NVIDIA), and Alex Long (Pluralis Research) in the UNSW Engineering breakfast panel on AGI and Physical AI [Event page](https://www.eventbrite.com.au/e/minds-and-machines-people-artificial-general-intelligence-tickets-2004932435887).
 
 ## ML4H 2026
 {: #ml4h}
@@ -215,6 +216,13 @@ UNSW Engineering and the UNSW AI Institute are hosting an evening on the harbour
 <span class="when">Friday 11 December · ICC Sydney, Room C4.5</span>
 
 Flora is an invited speaker at *Foundation Models for Temporal Systems: From Forecasting to World Modeling*. The workshop asks how time-series and foundation models should be trained, evaluated and deployed when temporal data is multimodal, irregular and shifting, with applications from climate to healthcare. We're also presenting [TRACE-TS](#trace-ts) at the workshop. [Workshop website](https://fmts-workshop.github.io).
+
+## XAI4Science workshop
+{: #xai4science}
+
+<span class="when">Saturday 12 December · Sydney</span>
+
+Flora gives a talk at the third edition of *XAI4Science: Knowledge Discovery and Trust through Interpretable Foundation Models*. The workshop brings together machine learning researchers, climate scientists and policy experts to make weather and climate foundation models interpretable, so that scientists can check a model relies on physically meaningful patterns before trusting its forecasts. [Workshop website](https://xai4science.github.io/).
 
 ## Grounded User Simulation, Paris
 {: #paris}
