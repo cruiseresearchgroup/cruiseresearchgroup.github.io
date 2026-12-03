@@ -2,7 +2,7 @@
 title: "CRUISE @ NeurIPS 2026"
 categories: newblog
 header-img: images/others/neurips2026.png
-description: "Sydney, 4–12 December: nine papers, talks at ML4H, the Australia–Korea AI Workshop and FMTS, and the events we're hosting around NeurIPS 2026."
+description: "Sydney, 4–12 December: eleven main-conference papers, three workshop papers, talks at ML4H, the Australia–Korea AI Workshop and FMTS, and the events we're hosting around NeurIPS 2026."
 ---
 
 <style>
@@ -22,11 +22,11 @@ description: "Sydney, 4–12 December: nine papers, talks at ML4H, the Australia
 
 <div class="nips26" markdown="1">
 
-NeurIPS comes to Sydney this year, and the CRUISE Lab at UNSW is at the conference all week. We have nine papers in the main conference: seven in the research track and two in the Evaluations & Datasets track. Flora Salim is also speaking at the UNSW Engineering breakfast before the conference, at ML4H on Sunday, at the Australia–Korea AI Workshop on Monday and at the FMTS workshop on Friday. On Tuesday evening, UNSW is hosting drinks on the harbour.
+NeurIPS comes to Sydney this year, and the CRUISE Lab at UNSW is at the conference all week. We have eleven papers in the main conference, seven in the research track and four in the Evaluations & Datasets track, and three more at workshops on Friday and Saturday. Flora Salim is also speaking at the UNSW Engineering breakfast before the conference, at ML4H on Sunday, at the Australia–Korea AI Workshop on Monday and at the FMTS workshop on Friday. On Tuesday evening, UNSW is hosting drinks on the harbour.
 
 The table below has everything with a date. Times are Sydney time (AEDT).
 
-<p class="toc"><a href="#the-week">The week</a> · <a href="#papers">Papers</a> · <a href="#minds-and-machines">Minds and Machines</a> · <a href="#ml4h">ML4H</a> · <a href="#australia-korea">Australia–Korea AI Workshop</a> · <a href="#latent-space">Latent Space</a> · <a href="#fmts">FMTS</a> · <a href="#paris">Paris</a> · <a href="#find-us">Find us</a></p>
+<p class="toc"><a href="#the-week">The week</a> · <a href="#papers">Papers</a> · <a href="#workshop-papers">Workshop papers</a> · <a href="#minds-and-machines">Minds and Machines</a> · <a href="#ml4h">ML4H</a> · <a href="#australia-korea">Australia–Korea AI Workshop</a> · <a href="#latent-space">Latent Space</a> · <a href="#fmts">FMTS</a> · <a href="#paris">Paris</a> · <a href="#find-us">Find us</a></p>
 
 ## The week
 {: #the-week}
@@ -37,14 +37,16 @@ The table below has everything with a date. Times are Sydney time (AEDT).
 | Sun 6 Dec, 10:20am | [ML4H 2026](#ml4h): Flora's perspective talk | Sydney Masonic Centre |
 | Mon 7 Dec, 8:30am–1:15pm | [Australia–Korea AI Workshop](#australia-korea), Session 1: Research Exchange | UNSW Kensington |
 | Tue 8 Dec, 10am–1pm | Posters: [FOGO](#fogo), [MAGE](#mage) | ICC Sydney, Hall 1–4 |
-| Tue 8 Dec, 5–8pm | Posters: [DecompRCA](#decomprca), [PPL-TSC](#ppl-tsc) | ICC Sydney, Hall 1–4 |
+| Tue 8 Dec, 5–8pm | Posters: [DecompRCA](#decomprca), [PPL-TSC](#ppl-tsc), [Effect-Level Validation](#effect-level) | ICC Sydney, Hall 1–4 |
 | Tue 8 Dec, 6:30–10:30pm | [Latent Space](#latent-space): NeurIPS drinks on the harbour | Pyrmont |
 | Wed 9 Dec, 10am–1pm | Poster: [Imperfectly Imperfect](#cogsuite) | ICC Sydney, Hall 1–4 |
 | Wed 9 Dec, 5–8pm | Poster: [CRC](#crc) | ICC Sydney, Hall 1–4 |
-| Thu 10 Dec, 8:30–11:30am | Poster: [GlucoFM](#glucofm), at the Atlanta site | Atlanta, Hall C1 |
+| Thu 10 Dec, 8:30–11:30am | Posters: [GlucoFM](#glucofm), [JARVIS-Bench](#jarvis-bench), at the Atlanta site | Atlanta, Hall C1 |
 | Thu 10 Dec, 10am–1pm | Poster: [AnyMo](#anymo) | ICC Sydney, Hall 1–4 |
 | Thu 10 Dec, 5–8pm | Poster: [OOD detection in continual learning](#ood-cl) | ICC Sydney, Hall 1–4 |
-| Fri 11 Dec | [FMTS workshop](#fmts): Flora's invited talk | ICC Sydney, Room C4.5 |
+| Fri 11 Dec | [FMTS workshop](#fmts): Flora's invited talk and the [TRACE-TS](#trace-ts) poster | ICC Sydney, Room C4.5 |
+| Sat 12 Dec, 11:15am–12pm | Workshop poster: [AutoB2G](#autob2g) | ICC Sydney, Room MR C2.5 & C2.6 |
+| Sat 12 Dec | Workshop poster: [FBTE](#fbte) | ICC Sydney, Hall 3 |
 | Sat 12 Dec, 8:30am–6:30pm Paris time | [Grounded User Simulation workshop](#paris), co-organised by Flora | Paris, Palais des congrès |
 
 ## Papers
@@ -86,6 +88,15 @@ Root cause analysis (RCA) methods are scored with top@k accuracy, which mixes up
 
 Deep reinforcement learning controls traffic signals well, but the learned controllers are opaque and hard to carry over to new intersections. PPL-TSC distils them into compact, human-readable programs. It runs an evolutionary search over phase utility functions, which score each candidate signal phase, with an LLM proposing and refining candidates. Each candidate is checked for validity and consistency with traffic-control principles, calibrated to match the reinforcement-learning teacher, and scored on both fidelity and traffic performance. The resulting policies are competitive with most teacher families, transfer better across scenarios and cost far less to compute.
 
+### Effect-Level Validation for Causal Discovery in Interactive Telemetry
+{: #effect-level}
+
+<span class="when">Tuesday 8 December, 5–8pm · Hall 1–4, poster #S1100 · Evaluations & Datasets track</span>
+<p class="links"><a href="https://arxiv.org/abs/2602.08340">arXiv</a> <a href="https://neurips.cc/virtual/2026/poster/139471">NeurIPS</a></p>
+<p class="authors">Dang Van Cong Hoang, Luan Pham, Minh Nguyen</p>
+
+Causal discovery is increasingly used to analyse telemetry from interactive systems, but a plausible causal graph does not guarantee a reliable product decision. We study one query on a deployed role-playing game: does early competitive play increase Day-1 retention? We treat discovered graphs as hypotheses, keep only those that identify the target effect with adequate treatment–control overlap, and validate the resulting effects with cross-algorithm stability, placebo, subsampling and E-value checks. The admissible graphs agree on one adjustment set and give a positive effect that keeps its sign under these checks, though its size depends on the adjustment set and constraints. A known-truth simulation and a second game dataset show the limits of the checks, and suggest that discovery pipelines for decision support should be evaluated at the level of the query and the effect, not the graph.
+
 ### Imperfectly Imperfect: Evaluating Graded Cognitive Diversity in LLM Persona Simulations
 {: #cogsuite}
 
@@ -113,6 +124,15 @@ Correcting a forecaster's residuals after the fact can reduce error, but a corre
 
 A collaboration with Google. GlucoFM is a lightweight foundation model for continuous glucose monitoring (CGM). It aligns irregular recordings to a 24-hour grid, keeps track of missing readings, and splits glucose dynamics into two streams: a slow glycemic trend and short-term deviations. It is pretrained on 109,066 hours of unlabelled CGM data from 477 people. Across four cohorts and seven phenotype-classification tasks, it gives the strongest linear-probing results among the models evaluated, improving average PR-AUC by 4.1 points over the best CGM-specific foundation model. The same frozen encoder also gives the lowest errors when predicting the two-hour glucose response to a meal.
 
+### JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces
+{: #jarvis-bench}
+
+<span class="when">Atlanta site · Wednesday 9 December, 4:30–7:30pm EST (Thursday 10 December, 8:30–11:30am Sydney) · Hall C1, poster #A1113 · Evaluations & Datasets track</span>
+<p class="links"><a href="https://arxiv.org/abs/2611.40844">arXiv</a> <a href="https://neurips.cc/virtual/2026/poster/138895">NeurIPS</a></p>
+<p class="authors">Weizhi Zhang, Wei-Chieh Huang, Yueqing Liang, Liwei Jiang, Zhengxiang Wang, Liangwei Yang, Zechen Li, et al. (59 authors)</p>
+
+Personal intelligence agents should learn a user's preferences, routines and emotional states over time, anticipate what they need and infer preferences they have never stated. Existing personalisation benchmarks lack long-term real-user data and reduce the problem to recommendation or fact retrieval. JARVIS-Bench is built from participants who contributed 28 to 44 days of multimodal self-tracking logs, structured personas and a 100-question implicit-preference survey across eight domains, extended with grounded synthetic trajectories. It covers four tasks: implicit preference reasoning, proactive help prediction, emotion-aware modelling and cross-domain transfer. We benchmark 54 LLMs from 11 model families, from no memory to lifelong memory. Memory and scale both help, but current frontier models are still far from robust personal intelligence.
+
 ### AnyMo: Geometry-Aware Setup-Agnostic Modeling of Human Motion in the Wild
 {: #anymo}
 
@@ -130,6 +150,36 @@ Signals from wearable motion sensors (IMUs) depend heavily on the setup: where t
 <p class="authors">Nimeshika Udayangani Hewa Dehigahawattage, Flora Salim, Christopher Leckie, Sarah Erfani</p>
 
 A collaboration with the University of Melbourne. A continual learner has to pick up new tasks without forgetting old ones, and also flag inputs it has never seen, without access to data from past tasks. Standard confidence-based OOD scores degrade in this setting. We propose a rehearsal-free framework inspired by Kolmogorov-Arnold Networks, whose local plasticity limits forgetting. A task-adaptive classifier, TA-KAN, controls activation locality per task to reduce recency bias and separate in-distribution from OOD inputs, and a geometry-guided OOD score complements its confidence without needing past data. The method reaches state-of-the-art OOD detection in continual learning while keeping in-distribution accuracy strong.
+
+## Workshop papers
+{: #workshop-papers}
+
+### TRACE-TS: Attribution-Grounded and Traceable Sensor-Language Reasoning for Human Activity Understanding
+{: #trace-ts}
+
+<span class="when">Friday 11 December · FMTS workshop, Room C4.5</span>
+<p class="links"><a href="https://arxiv.org/abs/2608.00200">arXiv</a> <a href="https://neurips.cc/virtual/2026/loc/sydney/175016">NeurIPS</a></p>
+<p class="authors">Sparsh Rastogi, Tanmay Kumar, Baiyu Chen, Jatin Bedi, Zechen Li, Flora Salim</p>
+
+Language models can now explain wearable sensor data in natural language, but their explanations are often only loosely tied to the signal: fluent, but impossible to check. TRACE-TS uses attribution from an expert classifier to find the salient spatio-temporal regions of the sensor data, builds reasoning traces with explicit evidence for each step, and trains a compact language model to generate them through gated cross-attention over sensor memory tokens. At inference the model outputs the activity and its reasoning trace together, without needing attribution or a teacher. We also introduce Semantic Node Match, an LLM-as-judge metric that finds hallucinated observations and broken evidence chains. Across seven wearable benchmarks, TRACE-TS reaches the best average accuracy and F1 (84.43% and 81.24%) and beats the best LLM-based baseline by 17.96% in F1.
+
+### AutoB2G: Agentic Simulation and Reinforcement Learning for Spatio-Temporal Grid-Interactive Building Control
+{: #autob2g}
+
+<span class="when">Saturday 12 December, 11:15am–12pm · AI Foundations for Power Grids workshop, Room MR C2.5 & C2.6</span>
+<p class="links"><a href="https://arxiv.org/abs/2603.26005">arXiv</a> <a href="https://neurips.cc/virtual/2026/loc/sydney/159623">NeurIPS</a> <a href="https://github.com/cruiseresearchgroup/AutoB2G">Code</a></p>
+<p class="authors">Borui Zhang, Nariman Mahdavi, Subbu Sethuvenkatraman, Flora Salim</p>
+
+Grid-interactive buildings can make electricity demand more flexible, but evaluating their controllers realistically means co-simulating buildings, reinforcement learning and the distribution grid, and wiring those simulators together by hand is slow. AutoB2G is a building–grid co-simulation environment that integrates CityLearn V2 with Pandapower and OpenDSS, supports balanced and unbalanced three-phase grid simulation, and reports a broad set of grid-side metrics. It organises simulation components as a directed acyclic graph of dependencies, and an LLM-based agent uses that structure to retrieve, compose, run, verify and repair simulation pipelines from a plain-language task description. On realistic distribution networks, this makes complex building–grid workflows more reliable to build and run.
+
+### Fixed-Boundary Token Exploration for Parameter-Efficient Continual Pre-Training of Mixture-of-Experts
+{: #fbte}
+
+<span class="when">Saturday 12 December · Continual Learning in the Era of Foundation Models and Embodied Agents workshop, Hall 3</span>
+<p class="links"><a href="https://neurips.cc/virtual/2026/loc/sydney/170478">NeurIPS</a></p>
+<p class="authors">Jiru Wang, Yang Liu, Toan Nguyen, Yifan Duan, Hao Xue, Hakim Hacid, Imran Razzak, Flora Salim</p>
+
+Continually pre-training a mixture-of-experts (MoE) model on new data means adapting which experts each token is routed to, without losing what the model already knows. We first show that tuning the router alone, even with much wider nonlinear routers, gives limited gains and does not stop forgetting. FBTE instead freezes the pretrained router and experts and learns a zero-initialised residual transformation of the token representations, so tokens can keep their original experts or cross the fixed routing boundaries to explore others. On OLMoE-1B-7B with continual pre-training on Dolmino-Mix, and with the same trainable-parameter budget as router tuning, FBTE gets 8.22% lower perplexity and 83.78% less average forgetting across four evaluation domains.
 
 ## Minds and Machines: People + Artificial General Intelligence
 {: #minds-and-machines}
@@ -164,7 +214,7 @@ UNSW Engineering and the UNSW AI Institute are hosting an evening on the harbour
 
 <span class="when">Friday 11 December · ICC Sydney, Room C4.5</span>
 
-Flora is an invited speaker at *Foundation Models for Temporal Systems: From Forecasting to World Modeling*. The workshop asks how time-series and foundation models should be trained, evaluated and deployed when temporal data is multimodal, irregular and shifting, with applications from climate to healthcare. [Workshop website](https://fmts-workshop.github.io).
+Flora is an invited speaker at *Foundation Models for Temporal Systems: From Forecasting to World Modeling*. The workshop asks how time-series and foundation models should be trained, evaluated and deployed when temporal data is multimodal, irregular and shifting, with applications from climate to healthcare. We're also presenting [TRACE-TS](#trace-ts) at the workshop. [Workshop website](https://fmts-workshop.github.io).
 
 ## Grounded User Simulation, Paris
 {: #paris}
