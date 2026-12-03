@@ -30,6 +30,8 @@ nav:
     href: "/publications"
   - name: "talks"
     href: "/talks"
+  - name: "blog"
+    href: "/blog"
   - name: "people"
     href: "/people"
   # - name: "Brick By Brick"
