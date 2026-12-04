@@ -201,7 +201,7 @@ At [Machine Learning for Health](https://ml4h.ahli.cc), Flora gives a perspectiv
 
 <span class="when">Monday 7 December, 8:30am–1:15pm · Michael Crouch Innovation Centre, UNSW Kensington</span>
 
-Session 1 is a research exchange between UNSW and KAIST. It is run by the UNSW AI Institute, KAIST, the Australia–Korea Business Council and UNSW Founders, with funding from the Australia–Korea Foundation of the Department of Foreign Affairs and Trade. Flora speaks on agentic decision-making, with talks from Toby Walsh, Erik Meijering and Vinayak Dixit from UNSW, and Jong Chul Ye, Jaegul Choo, Seong Joon Oh, Se-Young Yun and Juho Lee from KAIST. The session is invite-only. [Event page](https://luma.com/7rtt6joo).
+Session 1 is a research exchange between UNSW and KAIST. It is run by the UNSW AI Institute, KAIST, the Australia–Korea Business Council and UNSW Founders, with funding from the Australia–Korea Foundation of the Department of Foreign Affairs and Trade. Flora speaks on Parameter-efficient temporal modelling, reasoning, and continual learning, with talks from Toby Walsh, Erik Meijering and Vinayak Dixit from UNSW, and Jong Chul Ye, Jaegul Choo, Seong Joon Oh, Se-Young Yun and Juho Lee from KAIST. The session is invite-only. [Event page](https://luma.com/7rtt6joo).
 
 ## Latent Space
 {: #latent-space}
