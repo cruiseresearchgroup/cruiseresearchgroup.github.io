@@ -19,7 +19,7 @@ permalink: /blog/
                     <h3 class="post-title">
                         {{ post.title }}
                     </h3>
-                    <p class="list-post-title">
+                    <p class="list-post-title list-post-date">
                       posted on {{ post.date | date: "%B %-d, %Y" }}
                     </p>
                     <p class="list-detail" >

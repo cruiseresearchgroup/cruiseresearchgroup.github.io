@@ -496,6 +496,11 @@ tbody tr:nth-child(odd) th {
   align-items: center;
 }
 
+// blog list: keep the "posted on" date left-aligned under the title
+.list-post-date {
+  align-items: flex-start;
+}
+
 .list-detail {
   font-size: 15px;
   color: #838383;
@@ -647,4 +652,36 @@ tbody tr:nth-child(odd) th {
 .navbar-toggle, .navbar-default .navbar-toggle:hover {
   border: none;
   background-color: #FFF;
+}
+
+// fold the menu into the toggle button below 1080px (Bootstrap default is 768px),
+// so the links never wrap onto a second row
+@media (max-width: 1080px) {
+  .navbar-header {
+    float: none;
+  }
+  .navbar-toggle {
+    display: block;
+  }
+  .navbar-collapse {
+    border-top: 1px solid transparent;
+  }
+  .navbar-collapse.collapse {
+    display: none !important;
+  }
+  .navbar-collapse.collapse.in {
+    display: block !important;
+  }
+  .navbar-nav,
+  .navbar-right {
+    float: none !important;
+    margin: 7.5px 0;
+  }
+  .navbar-nav > li {
+    float: none;
+  }
+  .navbar-nav > li > a {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
 }

@@ -3,6 +3,24 @@ title: Projects
 permalink: /projects/
 ---
 
+### [FOGO: Forgetting-aware Orthogonalization Optimizer](https://cruiseresearchgroup.github.io/FOGO/)
+
+<div class="web-embed">
+  <a class="web-embed-open" href="https://cruiseresearchgroup.github.io/FOGO/" target="_blank" rel="noopener"><i class="fa fa-external-link"></i> Open in new tab</a>
+  <iframe src="https://cruiseresearchgroup.github.io/FOGO/" title="FOGO project page" loading="lazy"></iframe>
+</div>
+
+<hr>
+
+### [AnyMo: Geometry-Aware Setup-Agnostic Modeling of Human Motion in the Wild](https://baiyuchen.com/project/AnyMo)
+
+<div class="web-embed">
+  <a class="web-embed-open" href="https://baiyuchen.com/project/AnyMo" target="_blank" rel="noopener"><i class="fa fa-external-link"></i> Open in new tab</a>
+  <iframe src="https://baiyuchen.com/project/AnyMo" title="AnyMo project page" loading="lazy"></iframe>
+</div>
+
+<hr>
+
 ### [DecompRCA: Where Root Cause Analysis Fails](https://cruiseresearchgroup.github.io/DecompRCA/)
 
 <div class="web-embed">

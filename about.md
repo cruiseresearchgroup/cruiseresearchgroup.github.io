@@ -26,6 +26,7 @@ Collaborative Human-Centric AI Systems (CRUISE) Lab, led by [Prof. Flora Salim](
 
 ### Projects and Grants
 
+- [ARC Research Hub for AI-Powered Resilient Cities](https://rms.arc.gov.au/RMS/Report/Download/Report/1b0c8b2e-7bb0-4f2d-8f52-ad207cfbb41d/292), ARC 2026-2031
 - [User-centred design and testing of a conversational Artificial Intelligence (AI) chatbot to address language barriers in Emergency Department Triage](https://www.unsw.edu.au/newsroom/news/2024/12/UNSW-awarded-more-than-27m-for-ideas-and-development-research-grants), NHMRC Ideas Grant, 2025
 - [CRC-P Urban CoPilot](https://www.prnewswire.com/apac/news-releases/artificial-intelligence-revolutionizing-urban-planning-with-new-urban-copilot-302289872.html), 2025-2027
 - [ARC Industrial Transformation Training Centre (ITTC) for Whole Life Design of Carbon Neutral Infrastructure (DfCO2)](https://dfco2.org.au/program_4/), UNSW Node Lead & Program Lead of Analytics, ARC 2024-2029
