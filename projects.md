@@ -3,6 +3,15 @@ title: Projects
 permalink: /projects/
 ---
 
+### [MAGE: Multi-Agent Self-Evolution with Co-Evolutionary Knowledge Graphs](https://cruiseresearchgroup.github.io/mage-demo/)
+
+<div class="web-embed">
+  <a class="web-embed-open" href="https://cruiseresearchgroup.github.io/mage-demo/" target="_blank" rel="noopener"><i class="fa fa-external-link"></i> Open in new tab</a>
+  <iframe src="https://cruiseresearchgroup.github.io/mage-demo/" title="MAGE project page" loading="lazy"></iframe>
+</div>
+
+<hr>
+
 ### [FOGO: Forgetting-aware Orthogonalization Optimizer](https://cruiseresearchgroup.github.io/FOGO/)
 
 <div class="web-embed">
