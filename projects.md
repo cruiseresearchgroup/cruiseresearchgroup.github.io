@@ -3,6 +3,15 @@ title: Projects
 permalink: /projects/
 ---
 
+### [ReasonSpec-VLA: VLAs Acceleration with Reasoning-Aware Speculative Decoding](https://cruiseresearchgroup.github.io/spec_reasoning_auto_driving/)
+
+<div class="web-embed">
+  <a class="web-embed-open" href="https://cruiseresearchgroup.github.io/spec_reasoning_auto_driving/" target="_blank" rel="noopener"><i class="fa fa-external-link"></i> Open in new tab</a>
+  <iframe src="https://cruiseresearchgroup.github.io/spec_reasoning_auto_driving/" title="ReasonSpec-VLA project page" loading="lazy"></iframe>
+</div>
+
+<hr>
+
 ### [MAGE: Multi-Agent Self-Evolution with Co-Evolutionary Knowledge Graphs](https://cruiseresearchgroup.github.io/mage-demo/)
 
 <div class="web-embed">
